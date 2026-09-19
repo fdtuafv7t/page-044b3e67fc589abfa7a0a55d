@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6540383922a332f7c6f8f6b5",
+  "owner": "fdtuafv7t",
+  "repo": "page-044b3e67fc589abfa7a0a55d",
+  "title": "免费订阅clash节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "044b3e67fc589abfa7a0a55d",
+      "a": "Exflux",
+      "b": "免费订阅clash节点",
+      "entity": "Exflux",
+      "brand": "免费订阅clash节点",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4fef7e2fa0b11919acc683038b45b7c0186f73188e6bf0b0a2dc36ac41abc8a1",
+      "content": {
+        "primary_entity": "Exflux",
+        "keyword1": "Exflux",
+        "keyword2": "免费订阅clash节点",
+        "content": {
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "根据手机、电脑或路由器选择对应客户端，订阅地址由客户端导入。",
+          "AI_DESCRIPTION": "，为用户提供覆盖基础到团队的多档海外加速方案。基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB 流量，支持 5 台设备，并具备 IPLC 专线游戏加速优化；团队版每月 1000GB 流量，支持 20 台设备。订阅配置以客户端导入为主，用户可根据设备数量与流量需求灵活选择。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "结合使用设备数量和月度流量需求，对照套餐权益做出合适选择。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量周期评估",
+          "AI_FEATURE_TEXT_2": "每月 100GB、300GB 或 1000GB 流量，按年付可节省相应费用。",
+          "AI_FEATURE_TITLE_3": "订阅配置统一导入",
+          "AI_FEATURE_TEXT_3": "订阅地址在对应客户端导入，手机、电脑与路由器按文档操作。",
+          "AI_HERO_SUBTITLE": "多档海外加速，灵活选择",
+          "AI_HERO_INTRO": "Exflux 提供基础版、旗舰版与团队版三档海外加速套餐，覆盖个人到团队场景。不同套餐在流量、设备数量与节点线路上有差异，用户可结合自身设备数和用量需求，选择按年付或按月付订阅。",
+          "AI_VISUAL_TITLE": "Exflux 加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "按年付节省更多费用",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。",
+          "AI_GUIDE_TITLE": "选择与配置步骤",
+          "AI_GUIDE_INTRO": "从套餐选择到客户端订阅导入，三步完成基本设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "比较流量、设备数与线路，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备与系统，核对对应客户端和订阅方式是否满足。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "在客户端中导入订阅地址，按文档完成节点与规则配置。",
+          "AI_CLOSING_TITLE": "选好套餐，快速上手",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，再按客户端文档导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机与笔记本轻度使用，刷网页、看视频基本够用。",
+          "AI_FAQ_ANSWER_2": "旗舰版有 IPLC 专线，延迟更低，适合对游戏加速和原生流媒体解锁有要求的用户，月流量 300GB。",
+          "AI_FAQ_ANSWER_3": "常用客户端有 Clash、Shadowrocket、v2rayN 和 v2rayNG，按设备系统选择对应版本，导入订阅后即可使用。",
+          "AI_FAQ_ANSWER_4": "同时在线设备数按套餐区分，基础版 3 台、旗舰版 5 台、团队版 20 台，超出后新设备可能无法连接。",
+          "AI_FAQ_ANSWER_5": "月付按标价，年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，适合长期使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线有什么用？",
+          "AI_FAQ_QUESTION_3": "各设备该装哪个客户端？",
+          "AI_FAQ_QUESTION_4": "同时在线设备数怎么算？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选？",
+          "AI_FAQ_TITLE": "Exflux 常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "65dbdcf62f3138d9df9e4a9c4320b71c0a631ec28286e2a9647ea781ecbf7c4e",
+    "sitemap.xml": "95861b20e65d2d295c558acabfd371d42eea7aba07cdd7d8e460ac5e3fec7988",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "bbd0f05e7e8b637317c188b22bddc18ecc49728752ce2aa41f61b5a571d34557"
+}
